@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digital Government Services — Field Project &amp; Assessment</title>
+  <meta
+    name="description"
+    content="Digital Government Services field project portal featuring an interactive Digital Technology Quiz connected directly to Google Forms."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Ambient Background Mesh -->
+  <div class="ambient-canvas" aria-hidden="true">
+    <div class="ambient-orb orb-1"></div>
+    <div class="ambient-orb orb-2"></div>
+    <div class="ambient-grid"></div>
+  </div>
+
+  <!-- Top Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Digital Government Services Home">
+        <span class="brand-emblem" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="2" y="2" width="28" height="28" rx="9" fill="url(#brandGrad)" />
+            <path
+              d="M9 21.5H23M11 18.5V13.5M16 18.5V11.5M21 18.5V13.5M9.5 11.5L16 8L22.5 11.5"
+              stroke="white"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+            <defs>
+              <linearGradient id="brandGrad" x1="2" y1="2" x2="30" y2="30" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#1D4ED8" />
+                <stop offset="1" stop-color="#0EA5E9" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">Digital Government Services</span>
+          <span class="brand-sub">Field Project Portal</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#overview" class="nav-link">Overview</a>
+        <a href="#pillars" class="nav-link">E-Governance Pillars</a>
+        <a href="#assessment" class="nav-link">Assessment Form</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="sync-pill" title="Responses are submitted directly to your linked Google Form">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          <span class="sync-label">Google Forms Sync</span>
+        </div>
+        <a href="#assessment" class="btn btn-sm btn-primary header-cta">
+          <span>Quiz</span>
+          <span class="nav-progress-badge" id="nav-progress-badge">0/25</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero-section" id="overview">
+      <div class="container hero-grid">
+        <div class="hero-content reveal-up">
+          <div class="eyebrow-badge">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span>Field Project &middot; E-Governance &amp; Citizen Digital Literacy</span>
+          </div>
+
+          <h1 class="hero-title">
+            Modernizing Citizen Access Through
+            <span class="text-gradient">Digital Government Services</span>
+          </h1>
+
+          <p class="hero-description">
+            An interactive civic-technology field study evaluating foundational digital literacy,
+            web infrastructure awareness, cybersecurity readiness, and digital public services.
+            Complete the official 25-question assessment below&mdash;every response routes straight
+            to our connected Google Form.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#assessment" class="btn btn-primary btn-lg">
+              <span>Start Digital Technology Quiz</span>
+              <svg class="btn-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M10 4.5V15.5M10 15.5L5 10.5M10 15.5L15 10.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+            <a href="#pillars" class="btn btn-secondary btn-lg">
+              <span>Explore Project Pillars</span>
+            </a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric-item">
+              <span class="metric-value">25</span>
+              <span class="metric-label">Official Questions</span>
+            </div>
+            <div class="metric-divider" aria-hidden="true"></div>
+            <div class="metric-item">
+              <span class="metric-value">1 Mark</span>
+              <span class="metric-label">Per Question</span>
+            </div>
+            <div class="metric-divider" aria-hidden="true"></div>
+            <div class="metric-item">
+              <span class="metric-value">Live Sync</span>
+              <span class="metric-label">Google Forms Connected</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Visual Civic Architecture Card -->
+        <div class="hero-visual reveal-up" style="--delay: 120ms;">
+          <div class="civic-showcase-card">
+            <div class="showcase-header">
+              <div class="showcase-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="showcase-tag">E-GOVERNANCE PORTAL &middot; LIVE</span>
+            </div>
+
+            <div class="showcase-body">
+              <div class="showcase-highlight">
+                <div class="highlight-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path d="M12 3L4 7V12C4 16.97 7.41 21.6 12 22.9C16.59 21.6 20 16.97 20 12V7L12 3Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+                    <path d="M9 12.2L11.2 14.4L15.5 10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+                <div>
+                  <div class="highlight-title">Direct Response Pipeline</div>
+                  <div class="highlight-sub">Encrypted HTTPS submission to connected Google Form</div>
+                </div>
+              </div>
+
+              <div class="showcase-tracks">
+                <div class="track-row">
+                  <span class="track-name">Core Computing &amp; OS</span>
+                  <span class="track-pill">Q1 &ndash; Q7</span>
+                </div>
+                <div class="track-row">
+                  <span class="track-name">Web &amp; Cloud Ecosystem</span>
+                  <span class="track-pill">Q8 &ndash; Q13</span>
+                </div>
+                <div class="track-row">
+                  <span class="track-name">Cybersecurity &amp; Hygiene</span>
+                  <span class="track-pill">Q14 &ndash; Q23</span>
+                </div>
+                <div class="track-row">
+                  <span class="track-name">Digital Payments &amp; IoT</span>
+                  <span class="track-pill">Q24 &ndash; Q25</span>
+                </div>
+              </div>
+
+              <div class="showcase-footer">
+                <div class="status-chip">
+                  <span class="status-check" aria-hidden="true">&#10003;</span>
+                  <span>Word-for-Word Google Form Match</span>
+                </div>
+                <span class="mono-id">FORM #1FAIpQLSe</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- E-Governance Pillars Section -->
+    <section class="pillars-section" id="pillars">
+      <div class="container">
+        <div class="section-head reveal-up">
+          <span class="section-kicker">Field Project Framework</span>
+          <h2 class="section-title">Four Pillars of Digital Government Services</h2>
+          <p class="section-subtitle">
+            Effective e-governance depends on reliable digital infrastructure and informed citizens.
+            Our field assessment measures readiness across these four core domains.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card reveal-up" style="--delay: 40ms;">
+            <div class="pillar-icon icon-blue" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <rect x="3" y="4" width="18" height="12" rx="2" stroke="currentColor" stroke-width="1.8"/>
+                <path d="M8 20H16M12 16V20" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>Citizen Digital Literacy</h3>
+            <p>Understanding fundamental hardware, input/output peripherals, memory, and operating systems needed to access public portals.</p>
+          </article>
+
+          <article class="pillar-card reveal-up" style="--delay: 100ms;">
+            <div class="pillar-icon icon-cyan" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/>
+                <path d="M3.6 9H20.4M3.6 15H20.4M12 3C14.5 5.7 15.8 8.8 15.8 12C15.8 15.2 14.5 18.3 12 21C9.5 18.3 8.2 15.2 8.2 12C8.2 8.8 9.5 5.7 12 3Z" stroke="currentColor" stroke-width="1.8"/>
+              </svg>
+            </div>
+            <h3>Web &amp; Cloud Access</h3>
+            <p>Navigating web browsers, URLs, search engines, wireless networks, and cloud-hosted citizen service platforms.</p>
+          </article>
+
+          <article class="pillar-card reveal-up" style="--delay: 160ms;">
+            <div class="pillar-icon icon-emerald" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M12 3L5 6.5V11.5C5 16.2 8 20.4 12 21.8C16 20.4 19 16.2 19 11.5V6.5L12 3Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+                <path d="M9.5 12.2L11.2 13.9L14.8 10.3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3>Cybersecurity &amp; Trust</h3>
+            <p>Recognizing phishing threats, enforcing strong passwords, defending against malware, and utilizing network firewalls.</p>
+          </article>
+
+          <article class="pillar-card reveal-up" style="--delay: 220ms;">
+            <div class="pillar-icon icon-amber" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M4 7.5C4 6.12 5.12 5 6.5 5H17.5C18.88 5 20 6.12 20 7.5V16.5C20 17.88 18.88 19 17.5 19H6.5C5.12 19 4 17.88 4 16.5V7.5Z" stroke="currentColor" stroke-width="1.8"/>
+                <path d="M4 10H20M8 14.5H11" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>Digital Public Infrastructure</h3>
+            <p>Adopting instant digital payments like UPI alongside emerging AI and IoT technologies in smart public administration.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Connected Google Form Assessment Section -->
+    <section class="assessment-section" id="assessment">
+      <div class="container assessment-container">
+        <!-- Form Header Card -->
+        <div class="form-hero-card reveal-up">
+          <div class="form-hero-accent" aria-hidden="true"></div>
+          <div class="form-hero-top">
+            <div class="form-badge-group">
+              <span class="form-badge primary">Official Field Survey</span>
+              <span class="form-badge connected">
+                <span class="pulse-dot" aria-hidden="true"></span>
+                Connected to Google Forms
+              </span>
+            </div>
+            <a
+              id="external-form-link"
+              class="external-form-link"
+              href="https://docs.google.com/forms/d/e/1FAIpQLSeVT1xvt-m7rXUG-Kzmr1kChtPDj6MBX__oq4Y_f-uMyRkc-A/viewform?usp=header"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span>View Original Form</span>
+              <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M6 3.5H3.5V12.5H12.5V10M9.5 3.5H12.5V6.5M7 9L12.5 3.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+
+          <h2 class="form-main-title" id="form-main-title">Digital Technology Quiz</h2>
+          <p class="form-main-desc" id="form-main-desc">
+            Digital Technology Quiz<br />
+            Total Questions: 25<br />
+            Each question carries 1 mark.
+          </p>
+
+          <div class="form-meta-bar">
+            <span class="required-note"><span class="req-star">*</span> Indicates required question</span>
+            <div class="view-mode-switch" role="group" aria-label="Form display mode">
+              <button type="button" class="mode-btn is-active" data-mode="all" id="mode-all-btn">
+                All Questions (25)
+              </button>
+              <button type="button" class="mode-btn" data-mode="step" id="mode-step-btn">
+                Guided View (5 / page)
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sticky Progress & Quick-Jump Dock -->
+        <div class="progress-dock" id="progress-dock">
+          <div class="progress-dock-top">
+            <div class="progress-text">
+              <span class="progress-title">Assessment Progress</span>
+              <span class="progress-count" id="progress-count">0 of 25 answered</span>
+            </div>
+            <span class="progress-percent" id="progress-percent">0%</span>
+          </div>
+          <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="25" aria-valuenow="0" id="progress-bar-track">
+            <div class="progress-fill" id="progress-fill"></div>
+          </div>
+          <div class="question-dots" id="question-dots" aria-label="Question navigator"></div>
+        </div>
+
+        <!-- Validation Banner -->
+        <div class="validation-banner" id="validation-banner" role="alert" hidden>
+          <div class="validation-icon" aria-hidden="true">!</div>
+          <div class="validation-copy">
+            <strong>Please complete all required questions</strong>
+            <span id="validation-detail">Some questions still need an answer before submitting.</span>
+          </div>
+          <button type="button" class="btn btn-sm btn-secondary" id="jump-missing-btn">
+            Jump to First Unanswered
+          </button>
+        </div>
+
+        <!-- Main Connected Quiz Form -->
+        <form id="quiz-form" novalidate>
+          <div class="questions-stack" id="questions-stack"></div>
+
+          <!-- Guided Pagination Controls (visible in Guided View) -->
+          <div class="pagination-bar" id="pagination-bar" hidden>
+            <button type="button" class="btn btn-secondary" id="prev-page-btn">
+              &larr; Previous 5
+            </button>
+            <span class="page-indicator" id="page-indicator">Page 1 of 5</span>
+            <button type="button" class="btn btn-primary" id="next-page-btn">
+              Next 5 &rarr;
+            </button>
+          </div>
+
+          <!-- Submit Action Footer -->
+          <div class="form-submit-card reveal-up" id="form-submit-card">
+            <div class="submit-summary">
+              <div class="submit-status-title" id="submit-status-title">Ready to Submit?</div>
+              <p class="submit-status-sub" id="submit-status-sub">
+                Your answers will be securely sent directly to the connected Google Form responses sheet.
+              </p>
+            </div>
+            <div class="submit-actions">
+              <button type="button" class="btn btn-ghost" id="clear-form-btn">
+                Clear Form
+              </button>
+              <button type="submit" class="btn btn-primary btn-lg submit-btn" id="submit-btn">
+                <span class="btn-label">Submit Responses</span>
+                <span class="btn-spinner" aria-hidden="true"></span>
+              </button>
+            </div>
+          </div>
+        </form>
+
+        <!-- Submission Error Banner (if network fails) -->
+        <div class="error-banner" id="error-banner" role="alert" hidden>
+          <div class="error-copy">
+            <strong>Could not reach Google Forms</strong>
+            <p id="error-message">
+              Please check your internet connection and click Submit Responses again.
+            </p>
+          </div>
+          <button type="button" class="btn btn-sm btn-primary" id="retry-submit-btn">
+            Retry Submission
+          </button>
+        </div>
+
+        <!-- Success Confirmation Panel -->
+        <div class="success-card" id="success-card" hidden>
+          <div class="confetti-burst" id="confetti-burst" aria-hidden="true"></div>
+          <div class="success-ring" aria-hidden="true">
+            <svg viewBox="0 0 52 52" fill="none">
+              <circle cx="26" cy="26" r="24" stroke="currentColor" stroke-width="2.5" class="ring-circle" />
+              <path d="M16 26.5L22.8 33.2L36.5 19.5" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="ring-check" />
+            </svg>
+          </div>
+
+          <span class="success-kicker">Response Recorded in Google Forms</span>
+          <h3 class="success-title">Submission Successful</h3>
+          <p class="success-message" id="success-message">
+            Thank you! Your digital technology quiz has been submitted.
+          </p>
+
+          <div class="success-meta">
+            <div class="success-stat">
+              <span class="stat-label">Questions Submitted</span>
+              <span class="stat-value">25 / 25</span>
+            </div>
+            <div class="success-stat">
+              <span class="stat-label">Submitted At</span>
+              <span class="stat-value" id="submitted-time">--</span>
+            </div>
+            <div class="success-stat">
+              <span class="stat-label">Destination</span>
+              <span class="stat-value">Google Form Account</span>
+            </div>
+          </div>
+
+          <div class="success-actions">
+            <button type="button" class="btn btn-primary" id="submit-another-btn">
+              Submit Another Response
+            </button>
+            <button type="button" class="btn btn-secondary" id="toggle-receipt-btn">
+              View My Submitted Answers
+            </button>
+          </div>
+
+          <div class="receipt-panel" id="receipt-panel" hidden>
+            <h4>Submitted Response Summary</h4>
+            <div class="receipt-list" id="receipt-list"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <strong>Digital Government Services</strong> &middot; Field Project
+        <span class="footer-note">Connected live to Google Forms for official response collection.</span>
+      </div>
+      <a href="#top" class="footer-top-link">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <script src="form-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
